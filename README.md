@@ -1,9 +1,5 @@
 # Flexo AI
 
-<p align="center">
-  <a href="https://shiva-technologies-group.vercel.app/"><img src="https://img.shields.io/badge/Explore%20STG-Official%20Website-C9A96E?style=for-the-badge&labelColor=111111" alt="Explore Shiva Technologies Group" /></a>
-</p>
-
 Flexo AI is currently an Android WebView application with a local-first chat interface, built-in response catalogue, searchable user knowledge library, conversation history, settings, notifications and local JSON backup/restore.
 
 Repository: https://github.com/puttishiva147/Flexo-Ai
